@@ -3,7 +3,7 @@
 
 ### Connecting Skynodes to OpenVPN VPS node
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of the skyminer are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of the Skyminer are using the 192.168.0.0/24 subnet.*
 
 *Only proceed when you can access your manager after you have forwarded port 8000 in your Skyminer router and all nodes can be seen by it. Also all nodes must have the green mark next to the Discovery Addresses Status.*
 
@@ -13,3 +13,10 @@
 * [Buying a VPS node](#buying)
 * [Installing](#installing)
 * [Troubleshooting](#troubleshooting)
+
+
+## Introduction
+
+With opening up your ISP connection to the Skywire network you are vulnerable for users with bad intentions. Also some countries don't allow you to do some stuff with your connection which is allowed in other countries. By connecting your Skynodes to a VPN service you won't expose your original IP and have a much better night sleep.
+
+After this setup your nodes are connected to an OpenVPN server (which we are going to install by our self) and reroute all your traffic through the VPN server. Note: this guide is still a work in progress and could change.
