@@ -38,4 +38,4 @@ If you need help for getting a VPS for your VPN server, please contact @Yzord on
 
 ## Installing
 
-Now comes the fun part.
+Now comes the fun part. I assume you already have a VPS with a minimal installation of any distro. I advise to use CentOS7, but Ubuntu is also ok. Be sure
