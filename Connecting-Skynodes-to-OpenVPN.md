@@ -47,3 +47,8 @@ wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 If you get an 'wget' error, please install wget. 
 
 It will ask you some question, so please read them carefully. When it asks for the IP just push enter. Also push enter for UDP. When it asks for which DNS servers you want to use press enter again. Then it will ask for a client name. Type something and press enter. After that it will install OpenVPN Server for you on the VPS. This is gonna take a while, so have some patience. But when it is done, it is all set. No difficult configuration issues. Your VPN server is ready.
+
+We now need to make configuration files for all you nodes and your pc. 9 in total. We are going to do that with the following command
+```
+bash openvpn-install.sh
+```
