@@ -30,6 +30,6 @@ After this setup your nodes are connected to an OpenVPN server (which we are goi
 
 ## Buying
 
-This is the most tricky and the biggest part which needs your attention. Just buying a VPS is not the way you want to go. Because the IP of the VPS will be exposed you must try to get a VPS from a bulletproof hoster (like RootVPN.eu) of buy one somewhere where you can pay with Bitcoin. And even then you are not the safest, because your IP will be logged when buying one. As you might have noticed, this part is not easy.
+This is the most tricky and the biggest part which needs your attention. Just buying a VPS is not the way you want to go. Because the IP of the VPS will be exposed you must try to get a VPS from a bulletproof hoster (like RootVPN.eu or BadAss.Sx) of buy one somewhere where you can pay with Bitcoin. And even then you are not the safest, because your IP will be logged when buying one. As you might have noticed, this part is not easy.
 
 Most VPS hosters will block proxies/VPN's and Tor in your request. And most of the time you will found out when you already have paid.
