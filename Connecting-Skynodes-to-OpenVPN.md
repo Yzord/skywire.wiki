@@ -28,4 +28,4 @@ After this setup your nodes are connected to an OpenVPN server (which we are goi
 * Some Linux experience
 * Patience 
 
-## Buying a VPS node
+## Buying
