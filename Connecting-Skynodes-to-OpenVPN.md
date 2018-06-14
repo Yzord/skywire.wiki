@@ -20,3 +20,10 @@
 With opening up your ISP connection to the Skywire network you are vulnerable for users with bad intentions. Also some countries don't allow you to do some stuff with your connection which is allowed in other countries. By connecting your Skynodes to a VPN service you won't expose your original IP and have a much better night sleep.
 
 After this setup your nodes are connected to an OpenVPN server (which we are going to install by our self) and reroute all your traffic through the VPN server. Note: this guide is still a work in progress and could change.
+
+## Requirements
+
+* A cheap VPS node
+* Running Skynodes and manager (already accessible according to the manuals)
+* Some Linux experience
+* Patience 
