@@ -35,3 +35,7 @@ This is the most tricky and the biggest part which needs your attention. Just bu
 Most VPS hosters will block proxies/VPN's and Tor in your request. And most of the time you will found out when you already have paid.
 
 If you need help for getting a VPS for your VPN server, please contact @Yzord on Telegram. I host VPS without registration. But for this guide i will assume you already have one.
+
+## Installing
+
+Now comes the fun part.
