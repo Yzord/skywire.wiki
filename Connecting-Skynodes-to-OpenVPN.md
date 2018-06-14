@@ -10,6 +10,6 @@
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Setup using the official images](#setup)
-* [Usage](#usage)
+* [Buying a VPS node](#buying)
+* [Installing](#installing)
 * [Troubleshooting](#troubleshooting)
