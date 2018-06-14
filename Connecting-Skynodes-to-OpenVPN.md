@@ -38,4 +38,10 @@ If you need help for getting a VPS for your VPN server, please contact @Yzord on
 
 ## Installing
 
-Now comes the fun part. I assume you already have a VPS with a minimal installation of any distro. I advise to use CentOS7, but Ubuntu is also ok. Be sure you have hardened your VPS according to [this little guide](https://github.com/Yzord/skywire/wiki/Security-hardening-VPS) 
+Now comes the fun part. I assume you already have a VPS with a minimal installation of any distro. I advise to use CentOS7, but Ubuntu is also ok. Be sure you have hardened your VPS according to [this little guide](https://github.com/Yzord/skywire/wiki/Security-hardening-VPS).
+
+So login into your VPS and do the latest updates. When they are done we are going to install OpenVPN by typing the following
+```
+wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
+```
+If you get an 'wget' error, please install wget.
