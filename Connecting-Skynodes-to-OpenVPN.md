@@ -10,7 +10,7 @@
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Buying a VPS node](#buying a VPS node)
+* [Buying a VPS node](#buying)
 * [Installing](#installing)
 * [Troubleshooting](#troubleshooting)
 
