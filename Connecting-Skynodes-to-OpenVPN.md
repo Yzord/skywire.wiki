@@ -10,7 +10,7 @@
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Buying a VPS node](#buying)
+* [Buying a VPS node](#buying a VPS node)
 * [Installing](#installing)
 * [Troubleshooting](#troubleshooting)
 
@@ -27,3 +27,5 @@ After this setup your nodes are connected to an OpenVPN server (which we are goi
 * Running Skynodes and manager (already accessible according to the manuals)
 * Some Linux experience
 * Patience 
+
+## Buying a VPS node
