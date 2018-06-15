@@ -52,4 +52,8 @@ We now need to make configuration files for all you nodes and your pc. 9 in tota
 ```
 bash openvpn-install.sh
 ```
-Choose option 1. It will ask you for a clientname and this time we type 'skynode01' and press enter. When it is done, do this 7 more times like 'skynode02', 'skynode03' etc. After 'skynode08' you do it one more time but this time for 'SkyAdmin'. When you are done, nine configuration files are ready.
+Choose option 1. It will ask you for a clientname and this time we type 'skynode01' and press enter. When it is done, do this 7 more times like 'skynode02', 'skynode03' etc. After 'skynode08' you do it one more time but this time for 'SkyAdmin'. When you are done, nine configuration files are ready. When you do 
+```
+ls -al
+```
+you should see this
