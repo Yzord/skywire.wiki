@@ -129,8 +129,12 @@ and press enter. If everything worked out you just created the OpenVPN client co
 ```
 systemctl enable openvpn@client.service && service openvpn@client start
 ```
-If you did exactly what i told you to do the you are now connected to your own OpenVPN server. You can check the ip by doing 
+If you did exactly what i told you to do then you are now connected to your own OpenVPN server. You can check the ip by doing 
 ```
 curl ipinfo.io/ip
 ```
 If this worked out for you then do above steps also for Skynode03 t/m 08.
+
+When you are finished with configuring Skynode02 t/m Skynode08 then you are ready to configure Skynode01 (the manager). 
+
+And here comes the tricky part. When you configure Skynode01 the same as above, you won't be able to surf to the manager page like you do now. I am still checking how i can fix that, but i have a solution for that. You have to install Viscosity (Win/MacOS free for 30 days) or Tunnelbrick (MacOS free) on your computer. Import the SkyAdmin.ovpn file into the program and connect. When you can connect to your OpenVPN server then disconnect it and configure Skynode01 by above instructions.
