@@ -65,5 +65,5 @@ Good, we are ready to configure our skynodes. But the default images from the Sk
 
 ## Preparing the Skynodes
 
-**Before we are going to fix them, be sure you do NOT configure the manager (192.168.0.2) yet with the OpenVPN client. We do this one at the end.** 
+**Important:** Before we are going to fix them, be sure you do NOT configure the manager (192.168.0.2) yet with the OpenVPN client. We do this one at the end.
 
