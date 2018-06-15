@@ -67,3 +67,11 @@ Good, we are ready to configure our skynodes. But the default images from the Sk
 
 **Important:** Before we are going to fix them, be sure you do NOT configure the manager (192.168.0.2) yet with the OpenVPN client. We do this one at the end.
 
+Follow these steps per Skynode. After these steps go to the next Skynode and do the steps again. Until you reach Skynode08. So go to your manager page on port 8000 where you will see your 8 nodes so we can start the configuration.
+
+The first and biggest problem we have with the Skynode default images is the time. Every time when you reboot the Skyminer the time resets itself because there is no battery on de Pi's. So let's fix this.
+
+Go to the Skynode02 page in your manager and open up the Terminal. Let us first update & upgrade the distro
+```
+apt update -y && apt upgrade -y
+```
