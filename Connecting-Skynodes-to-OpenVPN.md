@@ -129,7 +129,8 @@ and press enter. If everything worked out you just created the OpenVPN client co
 ```
 systemctl enable openvpn@client.service && service openvpn@client start
 ```
-If you did exactly what i told you are now connected to your own OpenVPN server. You can check the ip by doing 
+If you did exactly what i told you to do the you are now connected to your own OpenVPN server. You can check the ip by doing 
 ```
 curl ipinfo.io/ip
 ```
+If this worked out for you then do above steps also for Skynode03 t/m 08.
