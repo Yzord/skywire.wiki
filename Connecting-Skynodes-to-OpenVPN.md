@@ -103,4 +103,26 @@ date
 ```
 And when everything went well your time has been updated. What we did here is configuring the date and time and when the Pi's are restarting it automatically will update the date and time to the current one instead of going back to 1 January. They do need internet though!
 
-Good, things are going into the right direction. Now it is time to configure the OpenVPN client.
+Good, things are going into the right direction. Now it is time to configure the OpenVPN client. Do the following
+```
+vim /etc/openvpn/client.conf
+```
+This will make a new file named client.conf. What we need to do now is paste the content of one of the ovpn files into this file.
+
+When you have read this tutorial very well then you still have your VPS terminal open. Go back to it and do the following
+```
+cat skynode02.ovpn
+```
+This will show you the content of that file. Be sure you copy EVERYTHING from it. Now go back to the terminal of Skynode02 and press
+```
+i
+```
+and paste the content you just have copied into the file. Then push
+```
+esc
+```
+and then you do
+```
+:wq!
+```
+and press enter.
