@@ -47,19 +47,21 @@ wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 ```
 If you get an 'wget' error, please install wget. 
 
-It will ask you some question, so please read them carefully. When it asks for the IP just push enter. Also push enter for UDP. When it asks for which DNS servers you want to use press enter again. Then it will ask for a client name. Type something and press enter. After that it will install OpenVPN Server for you on the VPS. This is gonna take a while, so have some patience. But when it is done, it is all set. No difficult configuration issues. Your VPN server is ready.
+It will ask you some question, so please read them carefully. When it asks for the IP just push enter. Also push enter for UDP. When it asks for which DNS servers you want to use press enter again. Then it will ask for a client name. Type SkyAdmin and press enter. After that it will install OpenVPN Server for you on the VPS. This is gonna take a while, so have some patience. But when it is done, it is all set. No difficult configuration issues. Your VPN server is ready.
 
 We now need to make configuration files for all you nodes and your pc. 9 in total. We are going to do that with the following command
 ```
 bash openvpn-install.sh
 ```
-Choose option 1. It will ask you for a clientname and this time we type 'skynode01' and press enter. When it is done, do this 7 more times like 'skynode02', 'skynode03' etc. After 'skynode08' you do it one more time but this time for 'SkyAdmin'. When you are done, nine configuration files are ready. When you do 
+Choose option 1. It will ask you for a clientname and this time we type 'skynode01' and press enter. When it is done, do this 7 more times like 'skynode02', 'skynode03' etc. until 'skynode08'. When you are done, nine configuration files are ready. When you do 
 ```
 ls -al
 ```
 you should see this
 
 ![skynodes](https://s15.postimg.cc/cql7t2mxn/Screen_Shot_2018-06-15_at_23.21.44.png)
+
+Be sure you leave the terminal open for later use!
 
 Good, we are ready to configure our skynodes. But the default images from the Skywire github are not perfect unfortunately. We have to fix them first before we can use them properly. 
 
@@ -99,4 +101,6 @@ To check if it is activated do the following
 ```
 date
 ```
-And when everything went well your time has been updated. What we did here is configuring the date and when the Pi's are restarting it automatically will update the time to the current one instead of going back to 1 January. They do need internet though!
+And when everything went well your time has been updated. What we did here is configuring the date and time and when the Pi's are restarting it automatically will update the date and time to the current one instead of going back to 1 January. They do need internet though!
+
+Good, things are going into the right direction. Now it is time to configure the OpenVPN client.
