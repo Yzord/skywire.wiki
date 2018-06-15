@@ -140,3 +140,5 @@ When you are finished with configuring Skynode02 t/m Skynode08 then you are read
 And here comes the tricky part. When you configure Skynode01 the same as above, you won't be able to surf to the manager page like you do now. I am still checking how i can fix that, but for now i have a solution for that. You have to install Viscosity (Win/MacOS free for 30 days) or Tunnelbrick (MacOS free) on your computer. Import the SkyAdmin.ovpn file into the program and connect. When you can connect to your OpenVPN server then disconnect it and configure Skynode01 by above instructions. When you start the OpenVPN client on Skynode01 and you can't access the manager page anymore then start the OpenVPN client on your computer and try to search for your manager page at http://10.8.0.2:8000 until http://10.8.0.10:8000. You will find your manager page back on the OpenVPN network.
 
 Positive side of it is that you can access your Skyminer manager page from everywhere in the world as long you are connected to your OpenVPN.
+
+## Troubleshooting
