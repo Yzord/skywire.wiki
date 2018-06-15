@@ -12,6 +12,7 @@
 * [Requirements](#requirements)
 * [Buying a VPS node](#buying)
 * [Installing OpenVPN](#installing)
+* [Preparing the Skynodes](#preparing)
 * [Troubleshooting](#troubleshooting)
 
 
@@ -61,6 +62,8 @@ you should see this
 ![skynodes](https://s15.postimg.cc/cql7t2mxn/Screen_Shot_2018-06-15_at_23.21.44.png)
 
 Good, we are ready to configure our skynodes. But the default images from the Skywire github are not perfect unfortunately. We have to fix them first before we can use them properly. 
+
+# Preparing the Skynodes
 
 **Before we are going to fix them, be sure you do NOT configure the manager (192.168.0.2) yet with the OpenVPN client. We do this one at the end.** 
 
