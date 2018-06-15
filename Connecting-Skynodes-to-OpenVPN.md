@@ -117,12 +117,19 @@ This will show you the content of that file. Be sure you copy EVERYTHING from it
 ```
 i
 ```
-and paste the content you just have copied into the file. Then push
+i means insert. Paste the content you just have copied into the file. Then push
 ```
 esc
 ```
-and then you do
+and then you type (not copy paste)
 ```
 :wq!
 ```
-and press enter.
+and press enter. If everything worked out you just created the OpenVPN client config for Skynode02. Now let's enable and start it.
+```
+systemctl enable openvpn@client.service && service openvpn@client start
+```
+If you did exactly what i told you are now connected to your own OpenVPN server. You can check the ip by doing 
+```
+curl ipinfo.io/ip
+```
