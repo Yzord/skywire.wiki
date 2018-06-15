@@ -88,3 +88,7 @@ You will see something like this
 ![time_setup](https://s15.postimg.cc/butbrgi3f/Screen_Shot_2018-06-16_at_00.17.57.png)
 
 Remove the # before _Servers=0.nl.pool.ntp.org 1.nl.pool.ntp.org 2.nl.pool.ntp.org 3.nl.pool.ntp.org_
+Now save the file and do the following
+```
+systemctl start systemd-timesyncd && systemctl enable systemd-timesyncd
+```
