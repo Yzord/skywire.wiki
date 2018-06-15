@@ -142,3 +142,6 @@ And here comes the tricky part. When you configure Skynode01 the same as above, 
 Positive side of it is that you can access your Skyminer manager page from everywhere in the world as long you are connected to your OpenVPN.
 
 ## Troubleshooting
+
+- I am not familiar with Vim. What to do now?
+Try [this page](https://www.linux.com/learn/vim-101-beginners-guide-vim) or use Nano
