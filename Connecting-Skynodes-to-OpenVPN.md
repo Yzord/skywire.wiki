@@ -11,7 +11,7 @@
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Buying a VPS node](#buying)
-* [Installing](#installing)
+* [Installing OpenVPN](#installing)
 * [Troubleshooting](#troubleshooting)
 
 
