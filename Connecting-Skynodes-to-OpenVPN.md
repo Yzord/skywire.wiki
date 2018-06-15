@@ -57,3 +57,4 @@ Choose option 1. It will ask you for a clientname and this time we type 'skynode
 ls -al
 ```
 you should see this
+![skynodes](https://s15.postimg.cc/cql7t2mxn/Screen_Shot_2018-06-15_at_23.21.44.png)
