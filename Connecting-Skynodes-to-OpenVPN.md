@@ -99,4 +99,4 @@ To check if it is activated do the following
 ```
 date
 ```
-And when everything went well your time has been updated (in this example into Dutch time)
+And when everything went well your time has been updated. What we did here is configuring the date and when the Pi's are restarting it automatically will update the time to the current one instead of going back to 1 January. They do need internet though!
