@@ -58,3 +58,5 @@ ls -al
 ```
 you should see this
 ![skynodes](https://s15.postimg.cc/cql7t2mxn/Screen_Shot_2018-06-15_at_23.21.44.png)
+
+Good, we are ready to configure our skynodes. But the default images from the Skywire github are not perfect unfortunately. We have to fix them first before we can use them properly.  
