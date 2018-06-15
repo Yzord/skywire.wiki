@@ -87,8 +87,15 @@ You will see something like this
 
 ![time_setup](https://s15.postimg.cc/butbrgi3f/Screen_Shot_2018-06-16_at_00.17.57.png)
 
+In your case there will be 0.debian.pool.ntp.org etc. instead of nl. So don't change it into nl :)
 Remove the # before _Servers=0.nl.pool.ntp.org 1.nl.pool.ntp.org 2.nl.pool.ntp.org 3.nl.pool.ntp.org_
+
 Now save the file and do the following
 ```
 systemctl start systemd-timesyncd && systemctl enable systemd-timesyncd
 ```
+To check if it is activated do the following
+```
+date
+```
+And when everything went well your time has been updated (in this example into Dutch time)
